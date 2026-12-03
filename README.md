@@ -3,7 +3,7 @@
 > 面向小米澎湃 HyperOS / MIUI 生态的 Android 综合工具应用，致力于成为小米用户的"全能助手"。
 
 🌐 **官网**：[mfskys.github.io/First](https://mfskys.github.io/First/)  
-📦 **下载**：[最新版本](https://1816736646.share.123pan.cn/123pan/Vot6Vv-HoIi3?notoken=1)
+📦 **下载**：[最新版本](https://hyperfirst.lanzouw.com/itX5y4i76iuj)
 
 ---
 
@@ -47,5 +47,5 @@
 ## 📎 链接
 
 - 🌐 官网：[mfskys.github.io/First](https://mfskys.github.io/First/)
-- 📦 下载：[Releases](https://1816736646.share.123pan.cn/123pan/Vot6Vv-HoIi3?notoken=1)
+- 📦 下载：[Releases](https://hyperfirst.lanzouw.com/itX5y4i76iuj)
 - 📧 反馈：通过应用内"提交反馈"或 GitHub Issues
